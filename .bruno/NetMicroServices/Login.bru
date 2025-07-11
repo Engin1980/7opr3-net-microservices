@@ -1,0 +1,23 @@
+meta {
+  name: Login
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:5238/api/auth/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email":"engin@seznam.cz"
+  }
+}
+
+script:post-response {
+  let data = res.body;
+  bru.setVar("jwt", data);
+  
+}

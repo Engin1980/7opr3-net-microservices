@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "Run MicroServices",
+    "Projects": [
+      {
+        "Path": "MicroServices\\IdentityProvider\\IdentityProvider.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "UserBOService\\UserBOService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "MicroServices\\OrderBOService\\OrderBOService.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
