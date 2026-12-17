@@ -7,7 +7,7 @@
         "Action": "Start"
       },
       {
-        "Path": "UserBOService\\UserBOService.csproj",
+        "Path": "MicroServices\\UserBOService\\UserBOService.csproj",
         "Action": "Start"
       },
       {
